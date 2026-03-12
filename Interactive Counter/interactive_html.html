@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Counter</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');</style>
+</head>
+<body class="flex justify-center item-center text-center 
+bg-black h-screen text-white select-none">
+
+    <div class="text-center mt-45">
+
+        <div>
+            <h1 class="text-6xl text-blue-400 font-bold mb-6">
+                Counter
+            </h1>
+        </div>
+
+        <span id="value" class="text-7xl font-bold">
+            0
+        </span>
+
+        <div class="mt-8 space-x-4">
+
+            <button id="decrease" class="border border-white 
+            rounded-xl px-4 py-2 text-white hover:bg-red-500 
+            transition cursor-pointer">
+                Decrease
+            </button>
+
+            <button id="reset" class="border border-white 
+            rounded-xl px-4 py-2 text-white hover:bg-gray-500
+            transition cursor-pointer">
+                Reset
+            </button>
+
+            <button id="increase" class="border border-white
+            rounded-xl px-4 py-2 text-white hover:bg-green-500
+            transition cursor-pointer">
+                Increase
+            </button>
+        </div>
+    </div>
+    <script src="interactive_javascript.js"></script>
+</body>
+</html>

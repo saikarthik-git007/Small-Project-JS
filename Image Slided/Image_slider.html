@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Slider</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');</style>
+</head>
+<body class="bg-gradient-to-r from-blue-300 to-purple-300
+min-h-screen flex flex-col justify-center items-center">
+    
+    <div class="w-[500px] text-center">
+
+        <img id="slider-image" class="rounded-lg shadow-lg
+        w-full h-[250px] object-cover">
+
+        <div class="mt-4 space-x-3">
+            
+            <button id="prev-btn" class="bg-red-500 
+            text-white px-4 py-2 rounded">
+            Previour
+            </button>
+
+            <button id="next-btn" class="bg-red-500
+            text-white px-4 py-2 rounded">
+                Next
+            </button>
+        </div>
+
+        <div id="dots" class="flex justify-center gap-2
+        mt-4">
+        </div>
+    </div>
+
+    <script src="image_slider_javascript_2.js"></script>
+</body>
+</html>

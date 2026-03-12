@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');</style>
+</head>
+<body class="flex justify-center items-center min-h-screen
+bg-gray-200">
+
+    <div class="shadow-lg bg-white p-6 rounded-lg w-[350px]">
+
+        <h3 class="font-bold text-2xl text-center mb-4">
+            Create an account
+        </h3>
+
+        <form id="signup-form" class="space-y-3">
+
+            <div>
+                <input id="name-id" type="text" 
+                placeholder="Full Name" 
+                class="w-full rounded border p-2">
+                <p id="name-error" class="bg-red-500 
+                text-sm mb-3"></p>
+            <div>
+
+            <div>
+                <input id="email-id" type="email" 
+                placeholder="Email"
+                class="w-full border p-2 rounded">
+                <p id="email-error" class="bg-red-500 
+                text-sm mb-3"></p>
+            </div>
+
+            <div>
+                <input id="password-id" type="password" 
+                placeholder="Password"
+                class="w-full border p-2 rounded">
+                <p id="password-error" class="bg-red-500 
+                text-sm mb-3"></p>
+            </div>
+
+            <div>
+                <input id="conf-pass-id" type="password" 
+                placeholder="Confirm Password"
+                class="w-full border p-2 rounded">
+                <p id="conf-pass-error" class="bg-red-500 
+                text-sm mb-3"></p>
+            </div>
+
+            <button type="submit" class="w-full bg-black
+            text-white rounded p-2">
+                Create Account
+            </button>
+        </form>
+    </div>
+</body>
+</html>
